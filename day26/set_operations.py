@@ -1,0 +1,5 @@
+first = set(input("First set: ").split())
+second = set(input("Second set: ").split())
+print("Union:", sorted(first | second))
+print("Intersection:", sorted(first & second))
+print("Difference:", sorted(first - second))
